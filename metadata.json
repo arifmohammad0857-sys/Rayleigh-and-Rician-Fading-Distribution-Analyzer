@@ -1,0 +1,6 @@
+{
+  "name": "Rayleigh & Rician Fading Distribution Analyzer",
+  "description": "Interactive engineering platform for small-scale fading analysis in wireless communication, featuring Rayleigh and Rician PDF/CDF simulations, engineering graph paper, numerical tables, and PDF practical reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
